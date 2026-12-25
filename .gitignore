@@ -55,3 +55,15 @@ artifacts/ecommerce/.env.development.local
 artifacts/ecommerce/.env.local
 artifacts/ecommerce/.env
 artifacts/api-server/.env
+
+# Runtime uploads (user content should live in Supabase Storage)
+artifacts/api-server/uploads/
+
+# Local Supabase CLI state
+/supabase/.temp/
+
+# Scratch debugging files
+/scratch/
+
+# Pasted conversation artifacts
+/attached_assets/
