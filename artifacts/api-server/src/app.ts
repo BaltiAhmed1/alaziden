@@ -49,6 +49,7 @@ const allowedOrigins = new Set(
     "https://boboshopy.tn",
     "https://www.boboshopy.tn",
     "http://192.168.1.154:5173",
+   "https://protagonist-two.vercel.app",
     ...(CORS_ORIGINS || []),
   ].map((o) => o.replace(/\/+$/, ""))
 );
