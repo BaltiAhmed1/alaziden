@@ -299,7 +299,7 @@ export default function Home() {
               Seasonal Privilege
             </p>
             <h2 className="font-serif text-4xl sm:text-5xl leading-tight mb-4">
-              Complimentary delivery on orders over 250 DT.
+              Complimentary delivery on orders over 100 DT.
             </h2>
             <p className="text-sm text-[#EDE6D8]/75 leading-relaxed">
               Every piece arrives carefully pressed in tissue within our signature minimalist packaging. Pay conveniently in cash when your order reaches your door.
