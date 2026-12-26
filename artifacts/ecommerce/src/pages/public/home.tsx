@@ -184,8 +184,8 @@ export default function Home() {
             className="group relative aspect-[4/5] overflow-hidden bg-[#172B22] block"
           >
             <img
-              src="/images/editorial-trousers.jpg"
-              alt="Workwear & Denim second-hand trousers"
+              src="/images/coll-trousers.jpg"
+              alt="Workwear and denim second-hand trousers"
               loading="lazy"
               className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
             />
@@ -209,8 +209,8 @@ export default function Home() {
             className="group relative aspect-[4/5] overflow-hidden bg-[#252525] block"
           >
             <img
-              src="/images/editorial-knitwear.jpg"
-              alt="Sweatshirts & hoodies collection"
+              src="/images/coll-hoodies.jpg"
+              alt="Sweatshirts and hoodies collection"
               loading="lazy"
               className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
             />
@@ -234,7 +234,7 @@ export default function Home() {
             className="group relative aspect-[4/5] overflow-hidden bg-[#EDE6D8] block"
           >
             <img
-              src="/images/editorial-ivory.jpg"
+              src="/images/coll-caps.jpg"
               alt="Caps collection"
               loading="lazy"
               className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
