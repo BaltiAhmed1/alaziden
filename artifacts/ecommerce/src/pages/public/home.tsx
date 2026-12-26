@@ -15,7 +15,7 @@ const LOOKBOOK_IMAGES = [
   { src: "/images/editorial-knitwear.jpg", alt: "Fine ribbed cashmere knitwear" },
   { src: "/images/editorial-trousers.jpg", alt: "Pleated charcoal wool trousers" },
   { src: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=85", alt: "Tailored winter overcoat" },
-  { src: "/images/brand-atelier.jpg", alt: "protagonist Atelier tailoring craft" },
+          { src: "/images/brand-atelier.jpg", alt: "Protagonist Wardrobe tailoring craft" },
 ];
 
 export default function Home() {
@@ -65,7 +65,7 @@ export default function Home() {
       setSubscribed(true);
       setEmail("");
       toast({
-        title: "Welcome to the Atelier",
+        title: "Welcome to Protagonist",
         description: "You are now subscribed to seasonal releases and private previews.",
       });
     },
@@ -90,7 +90,7 @@ export default function Home() {
       <section className="relative w-full min-h-[76vh] lg:min-h-[84vh] flex items-end lg:items-center overflow-hidden bg-[#252525]">
         <img
           src="/images/hero-atelier.jpg"
-          alt="protagonist Atelier Autumn Winter Collection"
+          alt="Protagonist Wardrobe Autumn Winter Collection"
           className="absolute inset-0 w-full h-full object-cover object-[74%_20%] lg:object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#252525]/80 via-[#252525]/30 to-[#252525]/10 lg:bg-gradient-to-r lg:from-[#252525]/72 lg:via-[#252525]/28 lg:to-transparent" />
@@ -98,15 +98,15 @@ export default function Home() {
         <div className="relative z-10 max-w-[1380px] mx-auto w-full px-6 sm:px-10 py-14 lg:py-24">
           <div className="max-w-xl text-[#EDE6D8]">
             <p className="text-[11px] uppercase tracking-[0.28em] text-[#EDE6D8]/85 mb-5">
-              Autumn / Winter · Atelier Edit
+              Handpicked Second-Hand Collection
             </p>
             <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.03] font-normal tracking-[-0.015em] mb-6">
-              Quiet tailoring,
+              Wear your style.
               <br />
-              <em>enduring</em> form.
+              <em>Find your story.</em>
             </h1>
             <p className="text-sm sm:text-base text-[#EDE6D8]/82 leading-relaxed max-w-md mb-9 font-light">
-              Thoughtfully cut silhouettes in virgin wool, brushed cashmere, and washed European linen. Delivered across Tunisia with Cash on Delivery.
+              Discover carefully selected second-hand clothing and caps from internationally recognized brands. Quality pieces, distinctive styles, and great value.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
@@ -119,7 +119,7 @@ export default function Home() {
                 href="/shop?new=true"
                 className="inline-flex items-center gap-2 border border-[#EDE6D8]/45 text-[#EDE6D8] px-7 py-4 text-[11px] uppercase tracking-[0.2em] font-medium hover:bg-[#EDE6D8]/12 transition-colors"
               >
-                New Arrivals
+                Explore New Arrivals
               </Link>
             </div>
           </div>
@@ -178,14 +178,14 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           <Link
-            href="/shop?category=Outerwear"
+            href="/shop?category=Trousers"
             className="group relative aspect-[4/5] overflow-hidden bg-[#172B22] block"
           >
             <img
-              src="/images/editorial-forest.jpg"
-              alt="Signature Tailoring Collection"
+              src="/images/editorial-trousers.jpg"
+              alt="Workwear & Denim second-hand trousers"
               loading="lazy"
               className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
             />
@@ -194,20 +194,23 @@ export default function Home() {
               <p className="text-[10px] uppercase tracking-[0.24em] text-[#EDE6D8]/80 mb-2">
                 Collection 01
               </p>
-              <h3 className="font-serif text-3xl sm:text-4xl mb-3">Signature Tailoring</h3>
+              <h3 className="font-serif text-3xl sm:text-4xl mb-3">Workwear &amp; Denim</h3>
+              <p className="text-xs text-[#EDE6D8]/70 mb-4 leading-relaxed">
+                Second-hand trousers from international brands — classic denim to workwear essentials.
+              </p>
               <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] border-b border-[#EDE6D8]/60 pb-1 group-hover:gap-3 transition-all">
-                Explore Outerwear <ArrowRight className="h-3 w-3" />
+                Explore Trousers <ArrowRight className="h-3 w-3" />
               </span>
             </div>
           </Link>
 
           <Link
-            href="/shop?category=Dresses"
+            href="/shop?category=Sweatshirts"
             className="group relative aspect-[4/5] overflow-hidden bg-[#252525] block"
           >
             <img
-              src="/images/editorial-ivory.jpg"
-              alt="Warm Ivory Capsule Collection"
+              src="/images/editorial-knitwear.jpg"
+              alt="Sweatshirts & hoodies collection"
               loading="lazy"
               className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
             />
@@ -216,9 +219,37 @@ export default function Home() {
               <p className="text-[10px] uppercase tracking-[0.24em] text-[#EDE6D8]/80 mb-2">
                 Collection 02
               </p>
-              <h3 className="font-serif text-3xl sm:text-4xl mb-3">Warm Ivory Capsule</h3>
+              <h3 className="font-serif text-3xl sm:text-4xl mb-3">Sweatshirts &amp; Hoodies</h3>
+              <p className="text-xs text-[#EDE6D8]/70 mb-4 leading-relaxed">
+                Graphic sweatshirts, classic hoodies, and distinctive designs from recognized brands.
+              </p>
               <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] border-b border-[#EDE6D8]/60 pb-1 group-hover:gap-3 transition-all">
-                Explore Dresses <ArrowRight className="h-3 w-3" />
+                Explore Sweatshirts <ArrowRight className="h-3 w-3" />
+              </span>
+            </div>
+          </Link>
+
+          <Link
+            href="/shop?category=Caps"
+            className="group relative aspect-[4/5] overflow-hidden bg-[#EDE6D8] block"
+          >
+            <img
+              src="/images/editorial-ivory.jpg"
+              alt="Caps collection"
+              loading="lazy"
+              className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#EDE6D8]/80 via-[#EDE6D8]/15 to-transparent" />
+            <div className="absolute bottom-8 left-8 right-8 text-[#252525]">
+              <p className="text-[10px] uppercase tracking-[0.24em] text-[#252525]/70 mb-2">
+                Collection 03
+              </p>
+              <h3 className="font-serif text-3xl sm:text-4xl mb-3">Caps Collection</h3>
+              <p className="text-xs text-[#252525]/70 mb-4 leading-relaxed">
+                A selection of caps from well-known brands — different designs and everyday essentials.
+              </p>
+              <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] border-b border-[#252525]/60 pb-1 group-hover:gap-3 transition-all">
+                Shop Caps <ArrowRight className="h-3 w-3" />
               </span>
             </div>
           </Link>
@@ -231,10 +262,10 @@ export default function Home() {
           <div className="flex items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-[10px] uppercase tracking-[0.24em] text-[#172B22] font-medium mb-2">
-                Just Landed
+                Latest Arrivals
               </p>
               <h2 className="font-serif text-3xl sm:text-5xl text-[#252525]">
-                New Arrivals
+                New Finds. Fresh Styles.
               </h2>
             </div>
             <Link
@@ -356,45 +387,111 @@ export default function Home() {
         </section>
       )}
 
-      {/* ═══ 8. BRAND STORY ═══ */}
+      {/* ═══ 8. ABOUT US ═══ */}
       <section id="brand-story" className="bg-[#252525] text-[#EDE6D8]">
         <div className="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-2">
           <div className="aspect-[4/3] lg:aspect-auto lg:min-h-[540px] overflow-hidden bg-[#172B22]">
             <img
               src="/images/brand-atelier.jpg"
-              alt="protagonist Atelier craftsmanship and natural fabrics"
+              alt="Protagonist Wardrobe selection of second-hand pieces"
               loading="lazy"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="px-6 sm:px-12 lg:px-20 py-16 lg:py-24 flex flex-col justify-center">
             <p className="text-[10px] uppercase tracking-[0.26em] text-[#EDE6D8]/60 mb-4">
-              The House Philosophy
+              About Us
             </p>
             <h2 className="font-serif text-4xl sm:text-5xl leading-[1.1] mb-6">
-              Crafted for longevity, not seasons.
+              More than just clothing.
             </h2>
             <p className="text-sm sm:text-[15px] text-[#EDE6D8]/78 leading-relaxed mb-5 max-w-lg">
-              Founded in Tunis with a European sensibility for restraint and proportion, protagonist Atelier focuses on the pieces you reach for instinctively. Every coat, knit, and trouser is refined for drape, natural breathability, and clean construction.
+              At Protagonist, style is about individuality, quality, and finding pieces that stand out. We offer a carefully selected collection of second-hand clothing and accessories from international brands, bringing together different styles and unique finds.
             </p>
             <p className="text-sm sm:text-[15px] text-[#EDE6D8]/70 leading-relaxed mb-9 max-w-lg">
-              We produce in considered small runs, choosing tactile fabrics that soften and gain character with every wear.
+              Every piece is selected with attention to its quality, condition, and character.
             </p>
-            <div className="grid grid-cols-3 gap-6 pt-8 border-t border-[#EDE6D8]/15 max-w-md">
-              <div>
-                <p className="font-serif text-3xl">100%</p>
-                <p className="text-[10px] uppercase tracking-[0.16em] text-[#EDE6D8]/60 mt-1">Inspected Finish</p>
-              </div>
-              <div>
-                <p className="font-serif text-3xl">24</p>
-                <p className="text-[10px] uppercase tracking-[0.16em] text-[#EDE6D8]/60 mt-1">Governorates</p>
-              </div>
-              <div>
-                <p className="font-serif text-3xl">14d</p>
-                <p className="text-[10px] uppercase tracking-[0.16em] text-[#EDE6D8]/60 mt-1">Easy Exchange</p>
-              </div>
-            </div>
+            <Link
+              href="/shop"
+              className="inline-flex items-center gap-3 self-start bg-[#EDE6D8] text-[#172B22] px-8 py-4 text-[11px] uppercase tracking-[0.2em] font-medium hover:bg-[#F4EFE5] transition-colors"
+            >
+              A new way to discover great style <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
+        </div>
+      </section>
+
+      {/* ═══ 8b. OUR SELECTION ═══ */}
+      <section className="border-b border-[#252525]/10 bg-[#F4EFE5]">
+        <div className="max-w-[1380px] mx-auto px-6 sm:px-10 py-16 lg:py-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.24em] text-[#172B22] font-medium mb-3">
+                Our Selection
+              </p>
+              <h2 className="font-serif text-4xl sm:text-5xl text-[#252525] leading-[1.05]">
+                Quality comes first.
+              </h2>
+            </div>
+            <p className="text-sm sm:text-[15px] text-[#5f5a52] leading-relaxed">
+              We believe second-hand deserves a closer look. Our pieces are carefully selected and checked to ensure good condition, quality, and everyday wearability — from timeless classics to distinctive streetwear, every selection has something worth discovering.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ 8c. WHY PROTAGONIST ═══ */}
+      <section className="max-w-[1380px] mx-auto px-6 sm:px-10 py-16 lg:py-24">
+        <div className="text-center max-w-2xl mx-auto mb-12">
+          <p className="text-[10px] uppercase tracking-[0.24em] text-[#172B22] font-medium mb-3">
+            Why Protagonist
+          </p>
+          <h2 className="font-serif text-4xl sm:text-5xl text-[#252525]">
+            The Protagonist Difference
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="border border-[#252525]/12 bg-[#F4EFE5] p-8">
+            <p className="font-serif text-2xl text-[#172B22] mb-3">Carefully selected</p>
+            <p className="text-sm text-[#5f5a52] leading-relaxed">
+              Every piece is chosen with attention to quality and condition.
+            </p>
+          </div>
+          <div className="border border-[#252525]/12 bg-[#F4EFE5] p-8">
+            <p className="font-serif text-2xl text-[#172B22] mb-3">International brands</p>
+            <p className="text-sm text-[#5f5a52] leading-relaxed">
+              Discover clothing and accessories from recognized brands around the world.
+            </p>
+          </div>
+          <div className="border border-[#252525]/12 bg-[#F4EFE5] p-8">
+            <p className="font-serif text-2xl text-[#172B22] mb-3">Accessible prices</p>
+            <p className="text-sm text-[#5f5a52] leading-relaxed">
+              Find quality second-hand pieces at prices that make sense.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ 8d. DELIVERY & PAYMENT ═══ */}
+      <section id="delivery" className="bg-[#172B22] text-[#EDE6D8]">
+        <div className="max-w-[1380px] mx-auto px-6 sm:px-10 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <p className="text-[10px] uppercase tracking-[0.26em] text-[#EDE6D8]/60 mb-3">
+              Delivery &amp; Payment
+            </p>
+            <h2 className="font-serif text-4xl sm:text-5xl leading-tight mb-4">
+              Your order, your way.
+            </h2>
+            <p className="text-sm text-[#EDE6D8]/75 leading-relaxed max-w-md">
+              Shopping with Protagonist is simple and convenient.
+            </p>
+          </div>
+          <ul className="space-y-4 text-sm text-[#EDE6D8]/85">
+            <li className="flex gap-3 items-start"><span className="text-[#EDE6D8]/50 mt-0.5">•</span> Delivery available across Tunisia.</li>
+            <li className="flex gap-3 items-start"><span className="text-[#EDE6D8]/50 mt-0.5">•</span> Cash on Delivery available.</li>
+            <li className="flex gap-3 items-start"><span className="text-[#EDE6D8]/50 mt-0.5">•</span> Orders carefully prepared.</li>
+            <li className="flex gap-3 items-start"><span className="text-[#EDE6D8]/50 mt-0.5">•</span> Free delivery on orders over 250 DT.</li>
+          </ul>
         </div>
       </section>
 
@@ -403,7 +500,7 @@ export default function Home() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
             <p className="text-[10px] uppercase tracking-[0.24em] text-[#172B22] font-medium mb-2">
-              In The Wild
+              Stay in the Loop
             </p>
             <h2 className="font-serif text-3xl sm:text-5xl text-[#252525]">
               {STORE_INFO.instagramHandle}
@@ -415,7 +512,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-[#252525] border-b border-[#252525]/40 pb-1 hover:text-[#172B22] hover:border-[#172B22] transition-colors w-fit"
           >
-            <Instagram className="h-3.5 w-3.5" /> Follow on Instagram
+            <Instagram className="h-3.5 w-3.5" /> Follow @protagonist.tun
           </a>
         </div>
 
@@ -449,7 +546,7 @@ export default function Home() {
             Private Dispatch
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl text-[#252525] mb-4">
-            Join the Atelier List
+            Join the Protagonist List
           </h2>
           <p className="text-sm text-[#5f5a52] leading-relaxed mb-8 max-w-md mx-auto">
             Receive early invitations to capsule drops, restocks, and seasonal notes — never more than twice a month.

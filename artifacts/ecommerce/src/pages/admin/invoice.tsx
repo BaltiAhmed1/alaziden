@@ -58,10 +58,10 @@ export default function Invoice() {
           <div className="flex flex-col sm:flex-row justify-between gap-6 pb-8 border-b border-[#252525]/20 mb-8">
             <div>
               <h1 className="font-serif text-4xl tracking-[0.14em] text-[#252525] leading-none">
-                protagonist
+                Protagonist
               </h1>
               <p className="text-[9px] uppercase tracking-[0.38em] text-[#5f5a52] mt-1 mb-4">
-                Atelier
+                Wardrobe
               </p>
               <p className="text-xs text-[#5f5a52] leading-relaxed">
                 {STORE_INFO.tagline}

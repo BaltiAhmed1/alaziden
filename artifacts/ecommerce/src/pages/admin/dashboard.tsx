@@ -149,7 +149,7 @@ export default function Dashboard() {
               <Users className="h-4 w-4 text-[#172B22]" strokeWidth={1.5} />
             </div>
             <p className="font-serif text-3xl text-[#252525]">{stats.totalSubscribers ?? 0}</p>
-            <p className="text-[11px] text-[#5f5a52] mt-1">Atelier subscribers</p>
+            <p className="text-[11px] text-[#5f5a52] mt-1">Protagonist subscribers</p>
           </div>
         </div>
       ) : null}

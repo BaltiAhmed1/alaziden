@@ -29,7 +29,7 @@ export function AdminLayout({ children }: { children: React.ReactNode }) {
   if (isLoading) {
     return (
       <div className="min-h-screen bg-[#EDE6D8] flex items-center justify-center text-xs uppercase tracking-[0.2em] text-[#172B22]">
-        Loading Atelier Console…
+        Loading Protagonist Console…
       </div>
     );
   }
@@ -57,8 +57,8 @@ export function AdminLayout({ children }: { children: React.ReactNode }) {
           >
             <Menu className="h-5 w-5" strokeWidth={1.5} />
           </button>
-          <span className="font-serif text-xl tracking-[0.14em]">protagonist</span>
-          <span className="text-[9px] uppercase tracking-[0.25em] text-[#EDE6D8]/60">Admin</span>
+          <span className="font-serif text-xl tracking-[0.14em]">Protagonist</span>
+          <span className="text-[9px] uppercase tracking-[0.25em] text-[#EDE6D8]/60">Wardrobe Admin</span>
         </div>
         <Link
           href="/"
@@ -84,9 +84,9 @@ export function AdminLayout({ children }: { children: React.ReactNode }) {
       >
         <div className="h-20 px-6 flex items-center justify-between border-b border-[#EDE6D8]/12">
           <Link href="/dashboard" className="block leading-none">
-            <span className="font-serif text-2xl tracking-[0.16em] block">protagonist</span>
+            <span className="font-serif text-2xl tracking-[0.16em] block">Protagonist</span>
             <span className="text-[9px] uppercase tracking-[0.34em] text-[#EDE6D8]/55 mt-1 block">
-              Atelier Console
+              Wardrobe Console
             </span>
           </Link>
           <button

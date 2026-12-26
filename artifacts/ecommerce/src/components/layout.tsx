@@ -19,10 +19,9 @@ import { STORE_INFO } from "@/lib/fashion";
 const NAV_LINKS = [
   { href: "/shop", label: "Shop All" },
   { href: "/shop?new=true", label: "New Arrivals" },
-  { href: "/shop?category=Outerwear", label: "Outerwear" },
-  { href: "/shop?category=Knitwear", label: "Knitwear" },
-  { href: "/shop?category=Dresses", label: "Dresses" },
-  { href: "/shop?category=Accessories", label: "Accessories" },
+  { href: "/shop?category=Trousers", label: "Trousers" },
+  { href: "/shop?category=Sweatshirts", label: "Sweatshirts" },
+  { href: "/shop?category=Caps", label: "Caps" },
 ];
 
 export function PublicLayout({ children }: { children: React.ReactNode }) {
@@ -95,10 +94,10 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
             </button>
             <Link href="/" className="flex flex-col leading-none group">
               <span className="font-serif text-[26px] sm:text-[30px] tracking-[0.14em] font-medium text-[#252525] group-hover:text-[#172B22] transition-colors">
-                protagonist
+                Protagonist
               </span>
               <span className="text-[8px] uppercase tracking-[0.38em] text-[#5f5a52] pl-0.5 mt-0.5">
-                Atelier
+                Wardrobe
               </span>
             </Link>
           </div>
@@ -198,10 +197,10 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
         <div className="flex items-center justify-between px-6 py-5 border-b border-[#252525]/12">
           <div>
             <span className="font-serif text-2xl tracking-[0.14em] text-[#252525] block leading-none">
-              protagonist
+              Protagonist
             </span>
             <span className="text-[8px] uppercase tracking-[0.35em] text-[#5f5a52] mt-1 block">
-              Atelier
+              Wardrobe
             </span>
           </div>
           <button
@@ -289,14 +288,14 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
             <div className="lg:col-span-1">
               <div className="mb-5">
                 <span className="font-serif text-3xl tracking-[0.14em] block leading-none">
-                  protagonist
+                  Protagonist
                 </span>
                 <span className="text-[9px] uppercase tracking-[0.38em] text-[#EDE6D8]/60 mt-1 block">
-                  Atelier
+                  Wardrobe
                 </span>
               </div>
               <p className="text-sm text-[#EDE6D8]/70 leading-relaxed max-w-xs">
-                Architectural silhouettes and enduring natural fabrics, crafted in small runs for quiet modern wardrobes.
+                Carefully selected second-hand clothing and caps from international brands.
               </p>
               <div className="flex items-center gap-3 mt-6">
                 <a
@@ -323,74 +322,63 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
             {/* Shop */}
             <div>
               <h3 className="font-sans text-[10px] uppercase tracking-[0.22em] text-[#EDE6D8]/50 font-medium mb-5">
-                Collections
+                Shop
               </h3>
               <ul className="space-y-3 text-sm text-[#EDE6D8]/80">
                 <li>
                   <Link href="/shop" className="hover:text-[#EDE6D8] transition-colors">
-                    Shop All
+                    All Products
                   </Link>
                 </li>
                 <li>
-                  <Link href="/shop?new=true" className="hover:text-[#EDE6D8] transition-colors">
-                    New Arrivals
+                  <Link href="/shop?category=Clothing" className="hover:text-[#EDE6D8] transition-colors">
+                    Clothing
                   </Link>
                 </li>
                 <li>
-                  <Link href="/shop?bestseller=true" className="hover:text-[#EDE6D8] transition-colors">
-                    Best Sellers
+                  <Link href="/shop?category=Jackets" className="hover:text-[#EDE6D8] transition-colors">
+                    Jackets
                   </Link>
                 </li>
                 <li>
-                  <Link href="/shop?category=Outerwear" className="hover:text-[#EDE6D8] transition-colors">
-                    Outerwear
+                  <Link href="/shop?category=Sweatshirts" className="hover:text-[#EDE6D8] transition-colors">
+                    Sweatshirts
                   </Link>
                 </li>
                 <li>
-                  <Link href="/shop?category=Knitwear" className="hover:text-[#EDE6D8] transition-colors">
-                    Knitwear
+                  <Link href="/shop?category=Trousers" className="hover:text-[#EDE6D8] transition-colors">
+                    Trousers
                   </Link>
                 </li>
-              </ul>
-            </div>
-
-            {/* Client Care */}
-            <div>
-              <h3 className="font-sans text-[10px] uppercase tracking-[0.22em] text-[#EDE6D8]/50 font-medium mb-5">
-                Client Care
-              </h3>
-              <ul className="space-y-3 text-sm text-[#EDE6D8]/80">
-                <li>Cash on Delivery across Tunisia</li>
-                <li>14-Day Size Exchange</li>
-                <li>Express 24–72h Dispatch</li>
                 <li>
-                  <Link href="/checkout" className="hover:text-[#EDE6D8] inline-flex items-center gap-1.5">
-                    Your Bag <ArrowRight className="h-3 w-3" />
+                  <Link href="/shop?category=Caps" className="hover:text-[#EDE6D8] transition-colors">
+                    Caps
                   </Link>
                 </li>
               </ul>
             </div>
 
-            {/* Contact */}
+            {/* Information */}
             <div>
               <h3 className="font-sans text-[10px] uppercase tracking-[0.22em] text-[#EDE6D8]/50 font-medium mb-5">
-                Atelier Contact
+                Information
               </h3>
               <ul className="space-y-3 text-sm text-[#EDE6D8]/80">
                 <li>
-                  <a href={STORE_INFO.phoneHref} className="inline-flex items-center gap-2.5 hover:text-[#EDE6D8]">
-                    <Phone className="h-3.5 w-3.5 text-[#EDE6D8]/50" />
-                    {STORE_INFO.phoneDisplay}
+                  <a href="/#brand-story" className="hover:text-[#EDE6D8] transition-colors">
+                    About Us
                   </a>
                 </li>
                 <li>
-                  <a href={`mailto:${STORE_INFO.email}`} className="inline-flex items-center gap-2.5 hover:text-[#EDE6D8]">
-                    <Mail className="h-3.5 w-3.5 text-[#EDE6D8]/50" />
-                    {STORE_INFO.email}
+                  <a href="/#delivery" className="hover:text-[#EDE6D8] transition-colors">
+                    Delivery &amp; Payment
                   </a>
                 </li>
-                <li className="text-[#EDE6D8]/60">{STORE_INFO.city}</li>
-                <li className="text-[#EDE6D8]/60 text-xs">Mon – Sat · 09:00 – 19:00</li>
+                <li>
+                  <a href={`mailto:${STORE_INFO.email}`} className="hover:text-[#EDE6D8] transition-colors">
+                    Contact Us
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
@@ -398,7 +386,15 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] uppercase tracking-[0.16em] text-[#EDE6D8]/45">
             <p>© {new Date().getFullYear()} {STORE_INFO.brandName}. All rights reserved.</p>
             <div className="flex items-center gap-6">
-              <span>{STORE_INFO.tagline}</span>
+              <span>Discover your next favorite piece.</span>
+              <a
+                href={STORE_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 hover:text-[#EDE6D8] transition-colors"
+              >
+                <Instagram className="h-3.5 w-3.5" /> {STORE_INFO.instagramHandle}
+              </a>
               <Link href="/dashboard" className="hover:text-[#EDE6D8] transition-colors">
                 Admin
               </Link>

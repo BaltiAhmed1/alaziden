@@ -22,7 +22,7 @@ export default function AdminLogin() {
       }),
     onSuccess: (data) => {
       login(data.token, data.admin);
-      toast({ title: "Welcome back", description: "Signed in to Atelier Console." });
+      toast({ title: "Welcome back", description: "Signed in to Protagonist Console." });
       setLocation("/dashboard");
     },
     onError: (err: any) => {
@@ -45,15 +45,15 @@ export default function AdminLogin() {
       <div className="hidden lg:block relative bg-[#172B22] overflow-hidden">
         <img
           src="/images/brand-atelier.jpg"
-          alt="protagonist Atelier"
+          alt="Protagonist Wardrobe"
           className="absolute inset-0 w-full h-full object-cover opacity-55"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#172B22] via-[#172B22]/40 to-transparent" />
         <div className="relative z-10 h-full p-14 flex flex-col justify-between text-[#EDE6D8]">
           <div>
-            <span className="font-serif text-3xl tracking-[0.16em] block leading-none">protagonist</span>
+            <span className="font-serif text-3xl tracking-[0.16em] block leading-none">Protagonist</span>
             <span className="text-[9px] uppercase tracking-[0.38em] text-[#EDE6D8]/70 mt-1 block">
-              Atelier Console
+              Wardrobe Console
             </span>
           </div>
           <div className="max-w-md">
@@ -82,7 +82,7 @@ export default function AdminLogin() {
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl text-[#252525] mb-2">Sign In</h1>
           <p className="text-sm text-[#5f5a52] mb-8">
-            Enter your credentials to open the protagonist Atelier dashboard.
+            Enter your credentials to open the Protagonist Wardrobe dashboard.
           </p>
 
           <form onSubmit={handleSubmit} className="space-y-5 bg-[#F4EFE5] border border-[#252525]/15 p-7 sm:p-8">

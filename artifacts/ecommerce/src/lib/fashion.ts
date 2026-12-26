@@ -104,13 +104,13 @@ export const TUNISIA_GOVERNORATES: Record<string, string[]> = {
 };
 
 export const STORE_INFO = {
-  brandName: "protagonist Atelier",
-  shortName: "protagonist",
-  tagline: "Contemporary Luxury Fashion",
+  brandName: "Protagonist Wardrobe",
+  shortName: "Protagonist",
+  tagline: "Second-Hand Collection",
   phoneDisplay: "+216 25 162 071",
   phoneHref: "tel:+21625162071",
   whatsappDigits: "21625162071",
-  email: "concierge@boboatelier.tn",
+  email: "concierge@protagonist.tn",
   instagramUrl: "https://www.instagram.com/protagonist.tun/",
   instagramHandle: "@protagonist.tun",
   facebookUrl: "https://www.facebook.com/protagonist.tun/",
