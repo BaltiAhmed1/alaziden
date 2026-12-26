@@ -89,8 +89,8 @@ export default function Home() {
       {/* ═══ 1. FULL-BLEED EDITORIAL HERO ═══ */}
       <section className="relative w-full min-h-[76vh] lg:min-h-[84vh] flex items-end lg:items-center overflow-hidden bg-[#252525]">
         <img
-          src="/images/hero-atelier.jpg"
-          alt="Protagonist Wardrobe Autumn Winter Collection"
+          src="/images/hero-man.jpg"
+          alt="Man wearing fashion clothing"
           className="absolute inset-0 w-full h-full object-cover object-[74%_20%] lg:object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#252525]/80 via-[#252525]/30 to-[#252525]/10 lg:bg-gradient-to-r lg:from-[#252525]/72 lg:via-[#252525]/28 lg:to-transparent" />
