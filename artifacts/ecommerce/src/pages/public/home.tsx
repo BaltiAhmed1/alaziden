@@ -10,12 +10,12 @@ import { STORE_INFO, optimizeImageUrl } from "@/lib/fashion";
 import { useToast } from "@/hooks/use-toast";
 
 const LOOKBOOK_IMAGES = [
-  { src: "/images/editorial-ivory.jpg", alt: "Warm ivory draped linen dress editorial" },
-  { src: "/images/editorial-forest.jpg", alt: "Deep forest green tailored wool blazer" },
-  { src: "/images/editorial-knitwear.jpg", alt: "Fine ribbed cashmere knitwear" },
-  { src: "/images/editorial-trousers.jpg", alt: "Pleated charcoal wool trousers" },
-  { src: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=85", alt: "Tailored winter overcoat" },
-          { src: "/images/brand-atelier.jpg", alt: "Protagonist Wardrobe tailoring craft" },
+  { src: "/images/lb-1.jpg", alt: "Second-hand clothing rack at thrift store" },
+  { src: "/images/lb-2.jpg", alt: "Vintage shirts on a clothing rack" },
+  { src: "/images/lb-3.jpg", alt: "Colorful collection of trousers" },
+  { src: "/images/lb-4.jpg", alt: "Man and woman posing in hoodies" },
+  { src: "/images/lb-5.jpg", alt: "T-shirts and caps at market" },
+  { src: "/images/lb-6.jpg", alt: "Women browsing vintage clothing" },
 ];
 
 export default function Home() {
@@ -151,7 +151,7 @@ export default function Home() {
             <RefreshCw className="h-4 w-4 text-[#172B22] shrink-0" strokeWidth={1.5} />
             <div>
               <p className="text-[11px] uppercase tracking-[0.18em] font-medium text-[#252525]">
-                14-Day Exchange
+                 
               </p>
               <p className="text-xs text-[#5f5a52]">Effortless size & style exchanges</p>
             </div>
