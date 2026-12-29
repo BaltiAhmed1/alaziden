@@ -88,7 +88,7 @@ async function main() {
       isFeatured: true,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Marais Forest Tailored Blazer",
@@ -125,7 +125,7 @@ async function main() {
       isFeatured: true,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Sienna Draped Linen Midi Dress",
@@ -162,7 +162,7 @@ async function main() {
       isFeatured: true,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Solstice Ribbed Cashmere Turtleneck",
@@ -200,7 +200,7 @@ async function main() {
       isFeatured: true,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Pleated Atelier Wide-Leg Trousers",
@@ -237,7 +237,7 @@ async function main() {
       isFeatured: false,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Crisp Organic Poplin Overshirt",
@@ -275,7 +275,7 @@ async function main() {
       isFeatured: false,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Saddle Leather Minimalist Tote",
@@ -307,7 +307,7 @@ async function main() {
       isFeatured: true,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
     {
       name: "Merino Crewneck Layering Knit",
@@ -343,7 +343,7 @@ async function main() {
       isFeatured: false,
       published: true,
       condition: "New",
-      warranty: " ",
+      warranty: "14-day exchange",
     },
   ];
 
